@@ -26,6 +26,7 @@ signal_dirac_tracker/
 ├── documentation.md         # Bedienung und Grobarchitektur
 ├── LICENSE                  # MIT-Lizenz für den Projektcode
 ├── Concept.jpg              # Konzeptbild
+├── Screenshot.png           # Screenshot der laufenden Anwendung
 ├── .gitignore               # Lokale und generierte Dateien ausschließen
 ├── requirements.txt
 ├── main.py                  # Einstiegspunkt und Qt-Event-Loop
@@ -70,7 +71,7 @@ signal_dirac_tracker/
 ## 7. Dokumentation und Tests
 
 * `documentation.md` ist aktuell zu halten und beschreibt die Anwendung und ihre Grobarchitektur. Bei mehreren Teiltools sind deren Schnittstellen zu dokumentieren; dafür sind Mermaid-Diagramme zu nutzen.
-* `README.md` enthält den Einstieg, Installation und Start, Testanweisungen sowie `Concept.jpg` als Konzeptdarstellung mit 50 % Breite.
+* `README.md` enthält den Einstieg, Installation und Start, Testanweisungen, einen Screenshot der laufenden Anwendung sowie `Concept.jpg` als Konzeptdarstellung mit 50 % Breite.
 * Für den Projektcode gilt die MIT-Lizenz in `LICENSE`.
 * Kernlogik und GUI-Bedienung einschließlich Pause, Fortsetzen und Änderungen bei laufender Simulation sind zu überprüfen. Die Tests werden mit `python -m unittest discover -s tests -v` ausgeführt.
 

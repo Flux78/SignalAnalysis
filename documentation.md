@@ -1,6 +1,6 @@
 # Signal- und Dirac-Tracker
 
-Für den schnellen Einstieg siehe [README.md](README.md).
+Für den schnellen Einstieg und einen Screenshot siehe [README.md](README.md).
 
 Lokale Desktop-Anwendung zur Simulation eines driftenden Sinussignals mit Rauschen und zufälligen Dirac-Stößen. Vier zeitlich synchronisierte Diagramme zeigen Signal und Referenz, die resultierende Kurve im Vergleich zum Eingang, die Abweichung der Steigung sowie den Alarmstatus. Eine LED zeigt Grün für stabil und Rot für Alarm.
 

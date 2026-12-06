@@ -2,6 +2,10 @@
 
 Eine lokale Python-Desktop-Anwendung zur Simulation und Echtzeit-Auswertung eines driftenden Sinussignals mit Rauschen und zufälligen Dirac-Stößen.
 
+## Screenshot
+
+![Laufende Simulation mit Signal, Ausgang, Steigungsabweichung und Trackerstatus](Screenshot.png)
+
 ## Konzept
 
 Die Konzeptdarstellung zeigt das Eingangssignal mit Dirac-Stößen, den gefilterten Sample-and-Hold-Ausgang und die Statusanzeige:
