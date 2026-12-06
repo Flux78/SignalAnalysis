@@ -1,0 +1,40 @@
+# Python-Bytecode und virtuelle Umgebungen
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Paketierung und Testergebnisse
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Lokale Editor-, Betriebssystem- und Protokolldateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+
+# Lokale Konfiguration und Schlüssel
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
